@@ -112,10 +112,11 @@ final class World: Sendable {
   /// Lets the time pass that it sleeps for.
   func wake() async throws {
     let delay = try await nextSleep()
-    let sleepers = state.withLock {
-      $0.now += delay
-      defer { $0.sleepers = [:] }
-      return $0.sleepers.values
+    let sleepers = state.withLock { state in
+      state.now += delay
+      // Named, as older versions of Swift do not know `$0` inside `defer`.
+      defer { state.sleepers = [:] }
+      return state.sleepers.values
     }
     sleepers.forEach { $0.wake.resume() }
   }

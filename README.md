@@ -33,7 +33,7 @@ In Xcode, choose **File**, **Add Package Dependencies** and paste
 `https://github.com/usedataplot/dataplot-swift`. Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/usedataplot/dataplot-swift", from: "0.1.1")
+.package(url: "https://github.com/usedataplot/dataplot-swift", from: "0.1.2")
 ```
 
 It needs Swift 6, and iOS 15, macOS 12, tvOS 15, watchOS 8 or visionOS 1.
@@ -162,8 +162,9 @@ each its own `storage`.
 ## Other platforms
 
 There are SDKs for [browsers](https://github.com/usedataplot/dataplot-web),
-[servers](https://github.com/usedataplot/dataplot-server) and
-[React Native](https://github.com/usedataplot/dataplot-react-native) too.
+[servers](https://github.com/usedataplot/dataplot-server),
+[React Native](https://github.com/usedataplot/dataplot-react-native) and
+[Kotlin](https://github.com/usedataplot/dataplot-kotlin) too.
 
 ## Help and contributing
 
