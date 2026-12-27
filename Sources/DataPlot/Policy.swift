@@ -1,7 +1,7 @@
 import Foundation
 
-// What may be collected (PRI-2, SDK-7). A copy of packages/contract/src/policy.ts:
-// fixtures/policy.json and a test keep the two in step.
+// What may be collected. Every SDK and the ingestion service have the same rules: the tests compare
+// these with the shared ones in Tests/DataPlotTests/Protocol.
 
 extension DataPlot {
   /// What may be collected about the people who use your app. It can only make the policy chosen

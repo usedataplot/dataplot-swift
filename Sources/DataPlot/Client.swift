@@ -1,5 +1,4 @@
 import Foundation
-import os
 
 extension DataPlot {
   /// Options for ``DataPlot/initialize(apiKey:host:configure:)``.
@@ -277,29 +276,4 @@ extension DataPlot {
 
 private func seconds(_ value: TimeInterval, instead: TimeInterval) -> TimeInterval {
   value.isFinite && value > 0 ? min(value, 86_400) : instead
-}
-
-extension Surroundings {
-  static var live: Surroundings {
-    let configuration = URLSessionConfiguration.ephemeral
-    configuration.httpShouldSetCookies = false
-    configuration.urlCache = nil
-    let session = URLSession(configuration: configuration)
-    let logger = Logger(subsystem: "DataPlot", category: "analytics")
-    return Surroundings(
-      send: { request in
-        let (data, response) = try await session.data(for: request)
-        guard let response = response as? HTTPURLResponse else {
-          throw URLError(.badServerResponse)
-        }
-        return (data, response)
-      },
-      log: { isWarning, message in
-        if isWarning {
-          logger.warning("\(message, privacy: .public)")
-        } else {
-          logger.debug("\(message, privacy: .public)")
-        }
-      })
-  }
 }

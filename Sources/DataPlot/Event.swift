@@ -1,6 +1,6 @@
 import Foundation
 
-/// The same numbers as `EVENT_LIMITS` in packages/contract/src/events.ts.
+/// What one event and one request may hold. The ingestion service has the same numbers.
 enum Limits {
   static let eventBytes = 32 * 1024
   static let bodyBytes = 1024 * 1024

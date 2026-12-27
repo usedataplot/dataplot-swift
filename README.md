@@ -1,14 +1,46 @@
-# DataPlot for Swift
+<p align="center">
+  <a href="https://github.com/usedataplot/dataplot-swift">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/usedataplot/dataplot-swift/main/.github/assets/logo-on-dark.png">
+      <img alt="DataPlot" src="https://raw.githubusercontent.com/usedataplot/dataplot-swift/main/.github/assets/logo-on-light.png" width="260">
+    </picture>
+  </a>
+</p>
 
-The DataPlot SDK for iPhone, iPad, Mac, Apple TV, Apple Watch and Apple Vision. No dependencies.
-Needs Swift 6, and iOS 15, macOS 12, tvOS 15, watchOS 8 or visionOS 1.
+<h1 align="center">DataPlot for Swift</h1>
+
+<p align="center">Know what people do in your app, with privacy rules built in.<br>For iPhone, iPad, Mac, Apple TV, Apple Watch and Apple Vision.</p>
+
+<p align="center">
+  <a href="https://github.com/usedataplot/dataplot-swift/tags"><img alt="Version" src="https://img.shields.io/github/v/tag/usedataplot/dataplot-swift?style=flat-square&color=5e6ad2&labelColor=1f2937&label=version"></a>
+  <a href="https://github.com/usedataplot/dataplot-swift/actions/workflows/ci.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/usedataplot/dataplot-swift/ci.yml?branch=main&style=flat-square&label=tests&labelColor=1f2937"></a>
+  <a href="https://www.swift.org"><img alt="Swift 6" src="https://img.shields.io/badge/Swift-6-5e6ad2?style=flat-square&labelColor=1f2937"></a>
+  <a href="https://github.com/usedataplot/dataplot-swift/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-5e6ad2?style=flat-square&labelColor=1f2937"></a>
+</p>
+
+> **Early days.** DataPlot is in development and not open to everybody yet. Until 1.0, a new minor version
+> may change the API. The [changelog](CHANGELOG.md) says what to do then.
+
+- **Private by default.** It asks your project what it may collect, before it reads or stores
+  anything. No advertising identifier, so no tracking prompt.
+- **Reliable.** Events survive restarts and lost connections, and are never counted twice.
+- **Out of the way.** Every method returns at once, may be called from any thread, and none throws.
+- **No dependencies.** Swift 6 with strict concurrency, and a privacy manifest for the App Store.
+
+## Install
 
 In Xcode, choose **File**, **Add Package Dependencies** and paste
 `https://github.com/usedataplot/dataplot-swift`. Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/usedataplot/dataplot-swift", from: "0.1.0")
+.package(url: "https://github.com/usedataplot/dataplot-swift", from: "0.1.1")
 ```
+
+It needs Swift 6, and iOS 15, macOS 12, tvOS 15, watchOS 8 or visionOS 1.
+
+## Quick start
+
+The key and the host are on the setup page of your project.
 
 ```swift
 import DataPlot
@@ -127,6 +159,19 @@ each its own `storage`.
   minutes, and other `4xx` drop it.
 - Sends what is waiting when the app goes to the background, and keeps what could not be sent.
 
+## Other platforms
+
+There are SDKs for [browsers](https://github.com/usedataplot/dataplot-web),
+[servers](https://github.com/usedataplot/dataplot-server) and
+[React Native](https://github.com/usedataplot/dataplot-react-native) too.
+
+## Help and contributing
+
+Found a bug, or missing something? [Open an issue](https://github.com/usedataplot/dataplot-swift/issues).
+Pull requests are welcome: [how to contribute](CONTRIBUTING.md).
+What changed in each version is in the
+[changelog](CHANGELOG.md).
+
 ## License
 
-MIT
+[MIT](LICENSE)

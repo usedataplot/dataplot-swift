@@ -7,5 +7,6 @@ let package = Package(
   products: [.library(name: "DataPlot", targets: ["DataPlot"])],
   targets: [
     .target(name: "DataPlot", resources: [.copy("PrivacyInfo.xcprivacy")]),
+    .testTarget(name: "DataPlotTests", dependencies: ["DataPlot"], exclude: ["Protocol"]),
   ]
 )

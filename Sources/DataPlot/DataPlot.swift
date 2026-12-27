@@ -9,7 +9,7 @@ import os
 public enum DataPlot {
   static let library = "dataplot-swift"
   /// Kept equal to the tag it is released as.
-  public static let version = "0.1.0"
+  public static let version = "0.1.1"
 
   private static let shared = Locked<Client?>(nil)
 
