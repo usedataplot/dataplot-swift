@@ -162,9 +162,17 @@ each its own `storage`.
 ## Other platforms
 
 There are SDKs for [browsers](https://github.com/usedataplot/dataplot-web),
-[servers](https://github.com/usedataplot/dataplot-server),
-[React Native](https://github.com/usedataplot/dataplot-react-native) and
-[Kotlin](https://github.com/usedataplot/dataplot-kotlin) too.
+[Node.js](https://github.com/usedataplot/dataplot-server), [React
+Native](https://github.com/usedataplot/dataplot-react-native),
+[Kotlin](https://github.com/usedataplot/dataplot-kotlin),
+[Flutter](https://github.com/usedataplot/dataplot-flutter),
+[Python](https://github.com/usedataplot/dataplot-python),
+[Go](https://github.com/usedataplot/dataplot-go), [PHP](https://github.com/usedataplot/dataplot-php),
+[Ruby](https://github.com/usedataplot/dataplot-ruby),
+[Java](https://github.com/usedataplot/dataplot-java),
+[.NET](https://github.com/usedataplot/dataplot-dotnet),
+[Unity](https://github.com/usedataplot/dataplot-unity) and [Unreal
+Engine](https://github.com/usedataplot/dataplot-unreal) too.
 
 ## Help and contributing
 
